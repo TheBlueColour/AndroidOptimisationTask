@@ -7,11 +7,11 @@ As I already made sure to anchor all my widgets and ui, it scaled all correctly 
 
 An example of how the game fits the screen in its entirity:
 
-![](images/Steamdeckexample.png)
+![](Images/Steamdeckexample.png)
 
 Example of the ui working with the gamepad:
 
-![](images/Gamepad.gif)
+![](Images/Gamepad.gif)
 
 As I am reusing a game I already worked on prior I added a new mechanic ontop of my already made game, I wanted to add the ability for the player to switch between the already existing sword and a gun to shoot the barrels instead. I made a gun with the modelling in unreal and then made it a skeletal mesh in unreal and added a muzzle socket so that I could use it to create a line trace as the shooting like I have done plenty times before. For some reason i ran into an issue where it wouldnt shoot straight so i made a seperate invisible static mesh to use as the socket and that fixed it so the player shoots straight.
 
@@ -19,24 +19,24 @@ My plan was to make the back steamdeck buttons to be the buttons that switch bet
 
 The button binds on the Steamdeck:
 
-![](images/Steambuttons.png)
+![](Images/Steambuttons.png)
 
 The button binds in Unreal:
 
-![](images/Inputbindings.png)
+![](Images/Inputbindings.png)
 
 Examples of the gameplay with the switching weapons and shooting:
 
-![](images/GameplayExample.gif)
+![](Images/GameplayExample.gif)
 
-![](images/Gameplayexample2.gif)
+![](Images/Gameplayexample2.gif)
 
 I had to make the barrels larger so that the player has an easier time hitting them.
 
 The performance stats with a zoomed in version to read easier:
 
-![](images/FpsCpuGpustats.png)
-![](images/ZoomIn.png)
+![](Images/FpsCpuGpustats.png)
+![](Images/ZoomIn.png)
 
 ## Resources
 
